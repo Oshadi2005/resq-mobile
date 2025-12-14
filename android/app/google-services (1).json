@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418428525780",
+    "project_id": "resq-mvp",
+    "storage_bucket": "resq-mvp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418428525780:android:791b3558dc823ceeca2f41",
+        "android_client_info": {
+          "package_name": "com.example.resq_mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvi7UspYGfCJMC2D1LhfEDOBauIKkJNuE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
